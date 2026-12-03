@@ -12,13 +12,13 @@ class Solution {
         // }else{
         //     return false;
         // }
-        //Optimal Approach
-        if(s.length() != t.length()){
+        // Optimal Approach
+        if(s.length()!=t.length()){
             return false;
         }
-        int[] frequencyArray = new int[26];
+        int [] frequencyArray = new int[26];
         for(int i=0;i<s.length();i++){
-            frequencyArray[s.charAt(i) - 'a']++;
+            frequencyArray[s.charAt(i)-'a']++;
             frequencyArray[t.charAt(i)-'a']--;
         }
         for(int count:frequencyArray){
